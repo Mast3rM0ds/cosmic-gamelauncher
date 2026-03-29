@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Cosmic Gamelauncher
+Comment=An game launcher for the COSMIC™ desktop
+Type=Application
+Icon=xyz.sonakrie.cosmic-game-launcher
+Exec=cosmic-gamelauncher %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+MimeType=
